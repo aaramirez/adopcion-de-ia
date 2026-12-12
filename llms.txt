@@ -1,0 +1,40 @@
+# IA en la empresa
+
+> Los pasos que da una empresa para adoptar la IA: diagnóstico, portafolio de casos, caso de negocio, modelo operativo, personas, pilotos que escalan, KPI y gobierno, recorridos con una empresa de servicios que sube la escalera de cinco niveles en doce meses.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/adopcion-de-ia/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/adopcion-de-ia/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/adopcion-de-ia/temario.md)
+
+## Parte 1 · Dónde estamos
+
+- [01. Adoptar no es comprar](https://aaramirez.github.io/adopcion-de-ia/01-adoptar-no-es-comprar.md)
+- [02. La escalera de madurez](https://aaramirez.github.io/adopcion-de-ia/02-la-escalera.md)
+- [03. Diagnóstico de preparación](https://aaramirez.github.io/adopcion-de-ia/03-diagnostico.md)
+
+## Parte 2 · Qué hacer primero
+
+- [04. Encontrar casos de uso](https://aaramirez.github.io/adopcion-de-ia/04-encontrar-casos.md)
+- [05. Priorizar el portafolio](https://aaramirez.github.io/adopcion-de-ia/05-priorizar.md)
+- [06. Caso de negocio y ROI](https://aaramirez.github.io/adopcion-de-ia/06-caso-de-negocio.md)
+
+## Parte 3 · Organizarse
+
+- [07. Modelo operativo](https://aaramirez.github.io/adopcion-de-ia/07-modelo-operativo.md)
+- [08. Comprar o construir](https://aaramirez.github.io/adopcion-de-ia/08-comprar-o-construir.md)
+- [09. Política de uso](https://aaramirez.github.io/adopcion-de-ia/09-politica-de-uso.md)
+
+## Parte 4 · Llevarlo a la práctica
+
+- [10. Personas y cambio](https://aaramirez.github.io/adopcion-de-ia/10-personas-y-cambio.md)
+- [11. Pilotos que escalan](https://aaramirez.github.io/adopcion-de-ia/11-pilotos-que-escalan.md)
+- [12. Medir](https://aaramirez.github.io/adopcion-de-ia/12-medir.md)
+
+## Parte 5 · La IA en toda la empresa
+
+- [13. Casos por área](https://aaramirez.github.io/adopcion-de-ia/13-casos-por-area.md)
+- [14. De UX a AX](https://aaramirez.github.io/adopcion-de-ia/14-de-ux-a-ax.md)
